@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grade Calculator</title>
+    <script>
+        function grade() {
+            let toc = parseInt(document.getElementById("toc").value);
+            let dms = parseInt(document.getElementById("dms").value);
+            let ase = parseInt(document.getElementById("ase").value);
+            let dbms = parseInt(document.getElementById("dbms").value);
+            let cpp = parseInt(document.getElementById("cpp").value);
+
+            let total = toc + dms + ase + dbms + cpp;
+            let average = total / 5;
+
+            let result = "";
+            if (average >= 90) {
+                result = "Grade: DISTINCTION";
+            } else if (average >= 80) {
+                result = "Grade: FIRST CLASS";
+            } else if (average >= 70) {
+                result = "Grade: SECOND CLASS";
+            } else if (average >= 60) {
+                result = "Grade: THIRD CLASS";
+            } else {
+                result = "Grade: FAIL";
+            }
+
+            document.getElementById("res").innerText = result;
+        }
+    </script>
+    <style>
+        .container {
+            width: 60%;
+            height: 400px;
+            border: 3px solid saddlebrown;
+            border-radius: 5px;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Enter Subject Marks:</h1><br>
+        TOC: <input type="number" id="toc"><br><br>
+        DMS: <input type="number" id="dms"><br><br>
+        ASE: <input type="number" id="ase"><br><br>
+        DBMS: <input type="number" id="dbms"><br><br>
+        CPP: <input type="number" id="cpp"><br><br>
+        IMSD:<input type="number" id="imsd"><br><br>
+        <button onclick="grade()">Check</button>
+        <h2>Result:</h2>
+        <p id="res"></p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weekday Display</title>
+</head>
+<body>
+    <h2>Weekday Display</h2>
+    <input type="number" id="dayNumber" placeholder="Enter day number (0-6)">
+    <button onclick="displayWeekday()">Get Weekday</button>
+    <div id="result"></div>
+
+    <script>
+        function displayWeekday() {
+            const dayNumber = parseInt(document.getElementById("dayNumber").value);
+            const weekdays = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+            const result = weekdays[dayNumber] || "Invalid day number. Please enter a number between 0 and 6.";
+            document.getElementById("result").innerHTML = result;
+        }
+    </script>
+</body>
+</html>

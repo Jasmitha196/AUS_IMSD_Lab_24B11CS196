@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function calculateFactorial()
+            {
+                let n=prompt("ENTER A NUMBER TO FIND FACTORIAL");
+                n=parseInt(n);
+                let f=1;
+                for(let i=1;i<=n;i++){
+                    f=f*i;
+                }
+                document.getElementById("fact").innerHTML=n +" ==> "+f;
+            }
+
+        </script>
+
+    </head>
+    <body>
+        <h1>FACTORIAL OF A GIVEN NUMBER:</h1>
+        <p id="fact"></p>
+        <button onclick="calculateFactorial()">FIND FACTORIAL</button>
+    </body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fibonacci Series</title>
+</head>
+<body>
+    <h2>Fibonacci Series</h2>
+    <input type="number" id="n" placeholder="Enter a number">
+    <button onclick="generateFibonacci()">Generate Series</button>
+    <div id="result"></div>
+
+    <script>
+        function generateFibonacci() {
+            const n = parseInt(document.getElementById("n").value);
+            if (isNaN(n) || n < 0) {
+                document.getElementById("result").innerHTML = "Please enter a non-negative number.";
+                return;
+            }
+
+            let series = [0, 1];
+            while (series[series.length - 1] + series[series.length - 2] <= n) {
+                series.push(series[series.length - 1] + series[series.length - 2]);
+            }
+            const filteredSeries = series.filter(num => num <= n);
+            document.getElementById("result").innerHTML = `Fibonacci Series: ${filteredSeries.join(", ")}`;
+        }
+    </script>
+</body>
+</html>

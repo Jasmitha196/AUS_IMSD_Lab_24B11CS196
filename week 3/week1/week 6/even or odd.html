@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function checkforeven()
+            {
+                let n=document.getElementById("input1").value;
+                n=parseInt(n);
+                if(n%2==0)
+                document.getElementById("res").innerHTML=n+ "is even number";
+            else
+                document.getElementById("res").innerHTML=n+ "is odd number";
+            }
+        </script>
+    </head>
+    <body>
+        <h1 style="align-content: center;">check for even or odd</h1>
+        <label>enter a number:</label>
+        <input type="number" id="input1">
+    <button onclick="checkforeven()">check</button><br>
+    RESULT:<p id="res"></p>
+    </body>
+</html>
